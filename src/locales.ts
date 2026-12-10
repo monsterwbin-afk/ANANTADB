@@ -86,6 +86,14 @@ export const translations = {
     },
     "newsData": [
       {
+        "date": "December 9, 2026",
+        "tag": "OFFICIAL PV",
+        "title": "Brand New 8-Minute Official PV Released: Immerse Yourself in the Ultimate Open-World Experience!",
+        "desc": "NetEase Games and Naked Rain Studio have dropped a stunning new 8-minute official promotional PV for Ananta, showcasing breathtaking open-world scenery, high-octane combat, and immersive urban traversal across Nova City!",
+        "contentIdx": 42,
+        "pinned": true
+      },
+      {
         "date": "November 4, 2026",
         "tag": "GAMEPLAY",
         "title": "Latest Gameplay Leaks: Seymour Gunfight Combat Showcase & Seamless Character Switching",
@@ -657,6 +665,14 @@ export const translations = {
       "mapLegend": "地图区域图例"
     },
     "newsData": [
+      {
+        "date": "December 9, 2026",
+        "tag": "OFFICIAL PV",
+        "title": "最新8分钟官方PV发布，大世界沉浸感拉满，大家尽情期待！",
+        "desc": "网易《代号：无限大》（Ananta）全新长达8分钟的官方宣传大片重磅释出！全景展现了新星城与宏大无缝大世界的绝美风光、高能战斗与沉浸式都市探索，敬请期待！",
+        "contentIdx": 42,
+        "pinned": true
+      },
       {
         "date": "2026年11月4日",
         "tag": "实机演示",
@@ -1230,6 +1246,14 @@ export const translations = {
     },
     "newsData": [
       {
+        "date": "December 9, 2026",
+        "tag": "OFFICIAL PV",
+        "title": "最新8分鐘官方PV發布，大世界沉浸感拉滿，大家盡情期待！",
+        "desc": "網易《代號：無限大》（Ananta）全新長達8分鐘的官方宣傳大片重磅釋出！全景展現了新星城與宏大無縫大世界的絕美風光、高能戰鬥與沉浸式都市探索，敬請期待！",
+        "contentIdx": 42,
+        "pinned": true
+      },
+      {
         "date": "2026年11月4日",
         "tag": "實機演示",
         "title": "最新實機爆料：賽墨角色實機槍戰玩法與無縫角色切換特輯",
@@ -1801,6 +1825,14 @@ export const translations = {
       "mapLegend": "マップの凡例"
     },
     "newsData": [
+      {
+        "date": "December 9, 2026",
+        "tag": "OFFICIAL PV",
+        "title": "最新8分間公式PV公開：圧倒的なオープンワールドの没入感を今すぐ体感せよ！",
+        "desc": "『Ananta（旧プロジェクト・ミュゲン）』の最新8分間公式プロモーション映像が公開！ノヴァシティの圧倒的な美しさ、爽快な戦闘、そしてシームレスな都市探索を余すところなくお届けします！",
+        "contentIdx": 42,
+        "pinned": true
+      },
       {
         "date": "2026年11月4日",
         "tag": "実机デモ",
@@ -2374,6 +2406,14 @@ export const translations = {
     },
     "newsData": [
       {
+        "date": "December 9, 2026",
+        "tag": "OFFICIAL PV",
+        "title": "최신 8분 공식 PV 공개: 압도적인 오픈월드 몰입감을 기대해주세요!",
+        "desc": "넷이즈와 네이키드 레인 스튜디오가 공개한 Ananta(프로젝트 무겐)의 최신 8분 공식 프로모션 영상! 노바 시티의 압도적인 오픈월드 풍경과 화끈한 전투, 심리스 도시 탐험을 확인하세요.",
+        "contentIdx": 42,
+        "pinned": true
+      },
+      {
         "date": "2026년 11월 4일",
         "tag": "실기 플레이",
         "title": "신규 실기 유출: 세이모어 총격전 액션 및 심리스 캐릭터 스위칭 특집",
@@ -2945,6 +2985,14 @@ export const translations = {
       "mapLegend": "Kartenlegenden-Zonen"
     },
     "newsData": [
+      {
+        "date": "December 9, 2026",
+        "tag": "OFFICIAL PV",
+        "title": "Brandneuer 8-minütiger offzieller PV veröffentlicht: Erleben Sie die ultimative offene Welt!",
+        "desc": "NetEase Games und Naked Rain Studio haben einen spektakulären 8-minütigen offiziellen Trailer für Ananta veröffentlicht, der atemberaubende Landschaften, actiongeladene Kämpfe und immersive Stadterkundungen in Nova City zeigt!",
+        "contentIdx": 42,
+        "pinned": true
+      },
       {
         "date": "4. November 2026",
         "tag": "GAMEPLAY",
@@ -3518,6 +3566,14 @@ export const translations = {
     },
     "newsData": [
       {
+        "date": "December 9, 2026",
+        "tag": "OFFICIAL PV",
+        "title": "Tout Nouveau PV Officiel de 8 Minutes : Plongez dans l'Expérience Ultime en Monde Ouvert !",
+        "desc": "NetEase Games et Naked Rain Studio ont dévoilé une nouvelle bande-annonce officielle de 8 minutes pour Ananta, mettant en vedette des paysages ouverts époustouflants, des combats dynamiques et l'exploration urbaine à Nova City !",
+        "contentIdx": 42,
+        "pinned": true
+      },
+      {
         "date": "4 novembre 2026",
         "tag": "GAMEPLAY",
         "title": "Dernières fuites de gameplay : Action de tir de Seymour & Changement de personnage fluide",
@@ -4090,6 +4146,14 @@ export const translations = {
     },
     "newsData": [
       {
+        "date": "December 9, 2026",
+        "tag": "OFFICIAL PV",
+        "title": "Nuovo PV Ufficiale di 8 Minuti Rilasciato: Immergiti nell'Esperienza Open-World Definitiva!",
+        "desc": "NetEase Games e Naked Rain Studio hanno pubblicato uno straordinario trailer promozionale ufficiale di 8 minuti per Ananta, che mostra paesaggi mozzafiato, combattimenti d'azione e l'esplorazione urbana di Nova City!",
+        "contentIdx": 42,
+        "pinned": true
+      },
+      {
         "date": "4 novembre 2026",
         "tag": "GAMEPLAY",
         "title": "Ultimi leak di gameplay: Azione di fuoco di Seymour e cambio personaggio fluido",
@@ -4661,6 +4725,14 @@ export const translations = {
       "mapLegend": "Легенда зон карты"
     },
     "newsData": [
+      {
+        "date": "December 9, 2026",
+        "tag": "OFFICIAL PV",
+        "title": "Вышел новый 8-минутный официальный трейлер: Оцените масштаб бесшовного открытого мира!",
+        "desc": "NetEase Games и Naked Rain Studio представили масштабный 8-минутный официальный видеоролик Ananta, демонстрирующий потрясающие пейзажи Нова-Сити, динамичные сражения и бесшовное исследование мегаполиса!",
+        "contentIdx": 42,
+        "pinned": true
+      },
       {
         "date": "4 ноября 2026",
         "tag": "ГЕЙМПЛЕЙ",
