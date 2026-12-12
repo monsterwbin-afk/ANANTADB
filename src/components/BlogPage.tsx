@@ -342,9 +342,11 @@ export function BlogPage({ initialPostId, onNavigateHome }: BlogPageProps) {
           <div className="flex flex-wrap items-center justify-between gap-4 mb-8 pb-4 border-b border-ananta-border">
             <button
               onClick={backToList}
-              className="flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-wider text-ananta-neon hover:text-white transition-colors cursor-pointer"
+              className="group inline-flex items-center gap-3 px-4 py-2.5 rounded-md bg-ananta-bg3/90 border border-ananta-neon/35 text-white font-mono text-xs font-semibold tracking-[0.14em] uppercase shadow-[0_0_15px_rgba(0,229,255,0.08)] hover:border-ananta-neon hover:bg-ananta-neon/10 hover:text-ananta-neon hover:shadow-[0_0_24px_rgba(0,229,255,0.25)] active:scale-[0.98] transition-all duration-200 cursor-pointer select-none"
             >
-              <ArrowLeft className="w-4 h-4" />
+              <span className="flex items-center justify-center w-6 h-6 rounded bg-ananta-neon/15 border border-ananta-neon/30 text-ananta-neon group-hover:bg-ananta-neon group-hover:text-black transition-all duration-200">
+                <ArrowLeft className="w-3.5 h-3.5 transition-transform duration-200 group-hover:-translate-x-0.5" />
+              </span>
               <span>{ui.backToList}</span>
             </button>
 
@@ -497,19 +499,21 @@ export function BlogPage({ initialPostId, onNavigateHome }: BlogPageProps) {
               </button>
 
               {/* Secondary Navigation & Share */}
-              <div className="flex items-center gap-4 mt-8 pt-6 border-t border-ananta-border/40 w-full justify-center">
+              <div className="flex flex-wrap items-center gap-4 mt-8 pt-6 border-t border-ananta-border/40 w-full justify-center">
                 <button
                   onClick={copyShareLink}
-                  className="flex items-center gap-1.5 px-4 py-2 rounded bg-[#0f141f] border border-ananta-border hover:border-ananta-neon/50 text-ananta-muted hover:text-ananta-neon font-mono text-xs transition-colors cursor-pointer"
+                  className="flex items-center gap-1.5 px-4 py-2.5 rounded-md bg-[#0f141f] border border-ananta-border hover:border-ananta-neon/50 text-ananta-muted hover:text-ananta-neon font-mono text-xs transition-colors cursor-pointer"
                 >
                   <Share2 className="w-3.5 h-3.5" />
                   <span>{ui.share}</span>
                 </button>
                 <button
                   onClick={backToList}
-                  className="flex items-center gap-1.5 px-4 py-2 rounded bg-[#0f141f] border border-ananta-border hover:border-white/50 text-ananta-muted hover:text-white font-mono text-xs transition-colors cursor-pointer"
+                  className="group inline-flex items-center gap-3 px-4 py-2 rounded-md bg-ananta-bg3/90 border border-ananta-neon/35 text-white font-mono text-xs font-semibold tracking-[0.14em] uppercase shadow-[0_0_15px_rgba(0,229,255,0.08)] hover:border-ananta-neon hover:bg-ananta-neon/10 hover:text-ananta-neon hover:shadow-[0_0_24px_rgba(0,229,255,0.25)] active:scale-[0.98] transition-all duration-200 cursor-pointer select-none"
                 >
-                  <ArrowLeft className="w-3.5 h-3.5" />
+                  <span className="flex items-center justify-center w-5 h-5 rounded bg-ananta-neon/15 border border-ananta-neon/30 text-ananta-neon group-hover:bg-ananta-neon group-hover:text-black transition-all duration-200">
+                    <ArrowLeft className="w-3 h-3 transition-transform duration-200 group-hover:-translate-x-0.5" />
+                  </span>
                   <span>{ui.backToList}</span>
                 </button>
               </div>

@@ -4,7 +4,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { ARTICLES_CONTENT_I18N } from '../articlesLocales';
 import { VideoPlayer } from './VideoPlayer';
 import { motion, AnimatePresence } from 'motion/react';
-import { X, Maximize2 } from 'lucide-react';
+import { X, Maximize2, ArrowLeft } from 'lucide-react';
 
 function parseDate(dateStr: string): Date {
   const str = dateStr.trim().toLowerCase();
@@ -197,7 +197,15 @@ export function NewsArticlePage({ articleIndex }: { articleIndex: number }) {
       <div className="min-h-[80vh] flex items-center justify-center bg-ananta-bg pt-20">
         <div className="text-center">
           <h1 className="font-display text-4xl text-white mb-4">ARTICLE NOT FOUND</h1>
-          <a href="/news/all" className="text-ananta-neon font-mono hover:underline">← BACK TO NEWS CENTER</a>
+          <a
+            href="/news/all"
+            className="group inline-flex items-center gap-3 px-4 py-2.5 rounded-md bg-ananta-bg3/90 border border-ananta-neon/35 text-white font-mono text-xs font-semibold tracking-[0.16em] uppercase shadow-[0_0_15px_rgba(0,229,255,0.08)] hover:border-ananta-neon hover:bg-ananta-neon/10 hover:text-ananta-neon hover:shadow-[0_0_24px_rgba(0,229,255,0.25)] active:scale-[0.98] transition-all duration-200 cursor-pointer select-none"
+          >
+            <span className="flex items-center justify-center w-6 h-6 rounded bg-ananta-neon/15 border border-ananta-neon/30 text-ananta-neon group-hover:bg-ananta-neon group-hover:text-black transition-all duration-200">
+              <ArrowLeft className="w-3.5 h-3.5 transition-transform duration-200 group-hover:-translate-x-0.5" />
+            </span>
+            <span>BACK TO NEWS CENTER</span>
+          </a>
         </div>
       </div>
     );
@@ -387,7 +395,15 @@ export function NewsArticlePage({ articleIndex }: { articleIndex: number }) {
        <div className="relative border-b border-ananta-border bg-ananta-bg2/50 overflow-hidden">
           <div className="absolute inset-0 opacity-[0.02] bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:24px_24px]" />
           <div className="max-w-7xl mx-auto px-[5vw] pt-20 pb-16 relative z-10">
-             <a href="/news/all" className="inline-block font-mono text-[0.65rem] tracking-[0.2em] text-ananta-muted uppercase hover:text-white mb-8">← BACK TO NEWS CENTER</a>
+             <a
+               href="/news/all"
+               className="group inline-flex items-center gap-3 px-4 py-2.5 mb-8 rounded-md bg-ananta-bg3/90 border border-ananta-neon/35 text-white font-mono text-xs font-semibold tracking-[0.16em] uppercase shadow-[0_0_15px_rgba(0,229,255,0.08)] hover:border-ananta-neon hover:bg-ananta-neon/10 hover:text-ananta-neon hover:shadow-[0_0_24px_rgba(0,229,255,0.25)] active:scale-[0.98] transition-all duration-200 cursor-pointer select-none"
+             >
+               <span className="flex items-center justify-center w-6 h-6 rounded bg-ananta-neon/15 border border-ananta-neon/30 text-ananta-neon group-hover:bg-ananta-neon group-hover:text-black transition-all duration-200">
+                 <ArrowLeft className="w-3.5 h-3.5 transition-transform duration-200 group-hover:-translate-x-0.5" />
+               </span>
+               <span>BACK TO NEWS CENTER</span>
+             </a>
              
              <div className="flex flex-col md:flex-row md:items-end justify-between mb-8">
                 <div>
