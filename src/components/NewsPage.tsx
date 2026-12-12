@@ -4,7 +4,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { ARTICLES_CONTENT_I18N } from '../articlesLocales';
 import { VideoPlayer } from './VideoPlayer';
 import { motion, AnimatePresence } from 'motion/react';
-import { X, Maximize2, ArrowLeft } from 'lucide-react';
+import { X, Maximize2, ArrowLeft, ArrowRight } from 'lucide-react';
 
 function parseDate(dateStr: string): Date {
   const str = dateStr.trim().toLowerCase();
@@ -433,8 +433,14 @@ export function NewsArticlePage({ articleIndex }: { articleIndex: number }) {
              <div className="text-xs font-mono text-ananta-muted tracking-wide uppercase">
                 END OF INTEL
              </div>
-             <a href="/news/all" className="text-sm font-mono text-ananta-neon uppercase tracking-wider hover:underline flex items-center gap-2">
-               Next Intel →
+             <a
+               href="/news/all"
+               className="group inline-flex items-center gap-3 px-4 py-2.5 rounded-md bg-ananta-bg3/90 border border-ananta-neon/35 text-white font-mono text-xs font-semibold tracking-[0.16em] uppercase shadow-[0_0_15px_rgba(0,229,255,0.08)] hover:border-ananta-neon hover:bg-ananta-neon/10 hover:text-ananta-neon hover:shadow-[0_0_24px_rgba(0,229,255,0.25)] active:scale-[0.98] transition-all duration-200 cursor-pointer select-none"
+             >
+               <span>Next Intel</span>
+               <span className="flex items-center justify-center w-6 h-6 rounded bg-ananta-neon/15 border border-ananta-neon/30 text-ananta-neon group-hover:bg-ananta-neon group-hover:text-black transition-all duration-200">
+                 <ArrowRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />
+               </span>
              </a>
           </div>
        </div>

@@ -1,52 +1,65 @@
 import React from 'react';
 import { SectionLabel, SectionTitle } from './DeepDive';
 import { useLanguage } from '../context/LanguageContext';
+import { ChevronRight } from 'lucide-react';
+
+export const BASE_ROSTER = [
+  {
+    id: 'taffy',
+    image: 'https://www.anantagame.com/pc/gw/20250904162009/assets/role-tafei_0ed12004.jpg',
+    gradientTo: '#1a0a1f',
+    typeClass: 'text-ananta-gold border-ananta-gold bg-ananta-gold/10',
+  },
+  {
+    id: 'richie',
+    image: 'https://www.anantagame.com/pc/gw/20250904162009/assets/role-lixi_a69544ea.jpg',
+    gradientTo: '#0a1a10',
+    typeClass: 'text-[#4ade80] border-[#4ade80] bg-[#4ade80]/10',
+  },
+  {
+    id: 'lykaia',
+    image: 'https://www.anantagame.com/pc/gw/20250904162009/assets/role-saimo_d1a180a7.jpg',
+    gradientTo: '#1a0f0a',
+    typeClass: 'text-ananta-neon2 border-ananta-neon2 bg-ananta-neon2/10',
+  },
+  {
+    id: 'captain',
+    image: 'https://www.anantagame.com/pc/gw/20250904162009/assets/role-captain_c7ae1344.jpg',
+    gradientTo: '#10101a',
+    typeClass: 'text-ananta-neon border-ananta-neon bg-ananta-neon/10',
+  },
+  {
+    id: 'shiye',
+    image: 'https://www.anantagame.com/2026/0824/7afe1c6cbac07efe994f349199c1e226.mp4',
+    gradientTo: '#1d1405',
+    typeClass: 'text-[#f59e0b] border-[#f59e0b] bg-[#f59e0b]/10',
+  },
+  {
+    id: 'yinglong',
+    image: 'https://www.anantagame.com/2026/0824/785d41051835c092af757a5b58cced50.mp4',
+    gradientTo: '#0c1c24',
+    typeClass: 'text-ananta-neon border-ananta-neon bg-ananta-neon/10',
+  }
+];
+
+const VIEW_ALL_ACD_LABELS: Record<string, string> = {
+  EN: 'View All A.C.D',
+  CN: '查看全部 A.C.D',
+  TW: '查看全部 A.C.D',
+  JP: 'すべての A.C.D を表示',
+  KR: '모든 A.C.D 보기',
+  DE: 'Alle A.C.D anzeigen',
+  FR: 'Voir tous les A.C.D',
+  IT: 'Vedi tutti gli A.C.D',
+  RU: 'Показать всех A.C.D',
+};
 
 export function Characters() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   
   const charData = (typeof t('charactersData') === 'object' ? t('charactersData') : []) as any[];
-  
-  const baseRoster = [
-    {
-      id: 'taffy',
-      image: 'https://www.anantagame.com/pc/gw/20250904162009/assets/role-tafei_0ed12004.jpg',
-      gradientTo: '#1a0a1f',
-      typeClass: 'text-ananta-gold border-ananta-gold bg-ananta-gold/10',
-    },
-    {
-      id: 'richie',
-      image: 'https://www.anantagame.com/pc/gw/20250904162009/assets/role-lixi_a69544ea.jpg',
-      gradientTo: '#0a1a10',
-      typeClass: 'text-[#4ade80] border-[#4ade80] bg-[#4ade80]/10',
-    },
-    {
-      id: 'lykaia',
-      image: 'https://www.anantagame.com/pc/gw/20250904162009/assets/role-saimo_d1a180a7.jpg',
-      gradientTo: '#1a0f0a',
-      typeClass: 'text-ananta-neon2 border-ananta-neon2 bg-ananta-neon2/10',
-    },
-    {
-      id: 'captain',
-      image: 'https://www.anantagame.com/pc/gw/20250904162009/assets/role-captain_c7ae1344.jpg',
-      gradientTo: '#10101a',
-      typeClass: 'text-ananta-neon border-ananta-neon bg-ananta-neon/10',
-    },
-    {
-      id: 'shiye',
-      image: 'https://www.anantagame.com/2026/0824/7afe1c6cbac07efe994f349199c1e226.mp4',
-      gradientTo: '#1d1405',
-      typeClass: 'text-[#f59e0b] border-[#f59e0b] bg-[#f59e0b]/10',
-    },
-    {
-      id: 'yinglong',
-      image: 'https://www.anantagame.com/2026/0824/785d41051835c092af757a5b58cced50.mp4',
-      gradientTo: '#0c1c24',
-      typeClass: 'text-ananta-neon border-ananta-neon bg-ananta-neon/10',
-    }
-  ];
 
-  const roster = baseRoster.map((base, i) => {
+  const roster = BASE_ROSTER.map((base, i) => {
     const cd = charData[i] || {};
     return {
       ...base,
@@ -60,8 +73,19 @@ export function Characters() {
 
   return (
     <section id="characters" className="px-[5vw] py-20 bg-ananta-bg2">
-      <SectionLabel text={t('sections.charLabel')} />
-      <SectionTitle text={t('sections.charTitle')} />
+      <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div>
+          <SectionLabel text={t('sections.charLabel')} />
+          <SectionTitle text={t('sections.charTitle')} className="!mb-0" />
+        </div>
+        <a
+          href="/wiki/characters/all"
+          className="shrink-0 w-max inline-flex items-center gap-1.5 px-4.5 py-2.5 mt-4 md:mt-0 rounded-sm border border-ananta-neon/25 text-ananta-neon font-mono text-[0.68rem] font-bold uppercase hover:bg-ananta-neon/10 transition-all cursor-pointer shadow-[0_0_15px_rgba(0,229,255,0.08)] active:scale-95 select-none"
+        >
+          <span>{VIEW_ALL_ACD_LABELS[lang] || VIEW_ALL_ACD_LABELS.EN}</span>
+          <ChevronRight className="w-3.5 h-3.5" />
+        </a>
+      </div>
       
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
         {roster.map(char => (

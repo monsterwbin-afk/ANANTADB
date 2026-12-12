@@ -11,6 +11,7 @@ import { CodesSection, CompareSection, TrackerSection } from './components/Datab
 import { FAQSection } from './components/FAQ';
 import { SystemRequirements } from './components/SystemRequirements';
 import { CharacterPage } from './components/CharacterPage';
+import { AgentsRosterPage } from './components/AgentsRosterPage';
 import { ToolkitSection } from './components/Toolkit';
 import { LegalPage } from './components/Legal';
 import { NewsCenterPage, NewsArticlePage } from './components/NewsPage';
@@ -77,8 +78,8 @@ export default function App() {
       if (path === '/news/all' || path === '/news/all/') {
         return '#/news/all';
       }
-      if (path.startsWith('/wiki/characters/')) {
-        return '#' + path;
+      if (path === '/wiki/characters' || path === '/wiki/characters/' || path.startsWith('/wiki/characters/')) {
+        return '#' + path.replace(/\/$/, '');
       }
       const legalPaths = ['/privacy', '/disclaimer', '/terms', '/about'];
       if (legalPaths.includes(path)) {
@@ -183,6 +184,9 @@ export default function App() {
     }
     if (currentHash === '#/news/all') {
       return <NewsCenterPage />;
+    }
+    if (currentHash === '#/wiki/characters/all' || currentHash === '#/wiki/characters') {
+      return <AgentsRosterPage />;
     }
     if (currentHash.startsWith('#/wiki/characters/')) {
       const charName = currentHash.replace('#/wiki/characters/', '');

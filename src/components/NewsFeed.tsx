@@ -1,6 +1,7 @@
 import React from 'react';
 import { SectionLabel, SectionTitle } from './DeepDive';
 import { useLanguage } from '../context/LanguageContext';
+import { ChevronRight } from 'lucide-react';
 
 function parseDate(dateStr: string): Date {
   const str = dateStr.trim().toLowerCase();
@@ -95,8 +96,12 @@ export function NewsFeed() {
           <SectionLabel text={t('sections.newsLabel')} />
           <SectionTitle text={t('sections.newsTitle')} className="!mb-0" />
         </div>
-        <a href="/news/all" className="font-mono text-[0.65rem] tracking-[0.15em] text-ananta-neon uppercase mt-4 md:mt-0 hover:glow-neon transition-all decoration-transparent border-b border-ananta-neon/30 hover:border-ananta-neon pb-1 w-max">
-          {t('sections.viewAll')}
+        <a
+          href="/news/all"
+          className="shrink-0 w-max inline-flex items-center gap-1.5 px-4.5 py-2.5 mt-4 md:mt-0 rounded-sm border border-ananta-neon/25 text-ananta-neon font-mono text-[0.68rem] font-bold uppercase hover:bg-ananta-neon/10 transition-all cursor-pointer shadow-[0_0_15px_rgba(0,229,255,0.08)] active:scale-95 select-none"
+        >
+          <span>{String(t('sections.viewAll')).replace(/\s*↗$/, '')}</span>
+          <ChevronRight className="w-3.5 h-3.5" />
         </a>
       </div>
 

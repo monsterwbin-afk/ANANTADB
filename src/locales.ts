@@ -37,7 +37,7 @@ export const translations = {
     "sections": {
       "newsLabel": "Latest Intel",
       "newsTitle": "News & Updates Center",
-      "viewAll": "View All Intel ↗",
+      "viewAll": "View All News ↗",
       "deepdiveLabel": "Deep Dive",
       "deepdiveTitle": "Everything We Know",
       "charLabel": "Roster Data",
@@ -625,7 +625,7 @@ export const translations = {
     "sections": {
       "newsLabel": "最新英特尔",
       "newsTitle": "新闻与更新中心",
-      "viewAll": "查看所有英特尔 ↗",
+      "viewAll": "查看全部新闻 ↗",
       "deepdiveLabel": "深入探讨",
       "deepdiveTitle": "我们所知道的一切",
       "charLabel": "名册数据",
@@ -1213,7 +1213,7 @@ export const translations = {
     "sections": {
       "newsLabel": "最新英特爾",
       "newsTitle": "新聞與更新中心",
-      "viewAll": "看全部英特爾 ↗",
+      "viewAll": "查看全部新聞 ↗",
       "deepdiveLabel": "深入探討",
       "deepdiveTitle": "我們所知道的一切",
       "charLabel": "名冊數據",
@@ -1801,7 +1801,7 @@ export const translations = {
     "sections": {
       "newsLabel": "最新情報",
       "newsTitle": "ニュース＆更新情報",
-      "viewAll": "すべて見る インテル ↗",
+      "viewAll": "すべてのニュースを見る ↗",
       "deepdiveLabel": "ディープダイブ",
       "deepdiveTitle": "私たちが知っていることすべて",
       "charLabel": "名簿データ",
@@ -2389,7 +2389,7 @@ export const translations = {
     "sections": {
       "newsLabel": "최신 소식",
       "newsTitle": "뉴스 및 업데이트 센터",
-      "viewAll": "인텔 모두 보기 ↗",
+      "viewAll": "모든 뉴스 보기 ↗",
       "deepdiveLabel": "심층 분석",
       "deepdiveTitle": "우리가 아는 모든 것",
       "charLabel": "명단 데이터",
@@ -2977,7 +2977,7 @@ export const translations = {
     "sections": {
       "newsLabel": "Neueste Infos",
       "newsTitle": "Neuigkeiten & Updates",
-      "viewAll": "Alle anzeigen Intel ↗",
+      "viewAll": "Alle News anzeigen ↗",
       "deepdiveLabel": "Tiefer Einblick",
       "deepdiveTitle": "Alles was wir wissen",
       "charLabel": "Dienstplandaten",
@@ -3565,7 +3565,7 @@ export const translations = {
     "sections": {
       "newsLabel": "Infos Récentes",
       "newsTitle": "Actualités & Mises à jour",
-      "viewAll": "Tout afficher Intel ↗",
+      "viewAll": "Voir toutes les actualités ↗",
       "deepdiveLabel": "Plongée profonde",
       "deepdiveTitle": "Tout ce que nous savons",
       "charLabel": "Données de la liste",
@@ -4153,7 +4153,7 @@ export const translations = {
     "sections": {
       "newsLabel": "Intel più recente",
       "newsTitle": "Centro notizie e aggiornamenti",
-      "viewAll": "Visualizza tutto Intel ↗",
+      "viewAll": "Vedi tutte le notizie ↗",
       "deepdiveLabel": "Immersione profonda",
       "deepdiveTitle": "Tutto ciò che sappiamo",
       "charLabel": "Dati dell'elenco",
@@ -4741,7 +4741,7 @@ export const translations = {
     "sections": {
       "newsLabel": "Последняя информация",
       "newsTitle": "Центр новостей и обновлений",
-      "viewAll": "Просмотреть все Intel ↗",
+      "viewAll": "Показать все новости ↗",
       "deepdiveLabel": "Глубокое погружение",
       "deepdiveTitle": "Все, что мы знаем",
       "charLabel": "Реестровые данные",

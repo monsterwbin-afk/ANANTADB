@@ -119,9 +119,22 @@ export function SEOManager({ currentHash }: SEOManagerProps) {
         title = `${art.title} | Ananta News`;
         description = art.desc || description;
       }
+    } else if (currentHash === '#/wiki/characters/all' || currentHash === '#/wiki/characters') {
+      const titles: Record<string, string> = {
+        EN: 'Confirmed A.C.D. Agents Roster & Profiles',
+        CN: '已确认 A.C.D. 探测员名册与档案总览',
+        TW: '已確認 A.C.D. 探測員名冊與檔案總覽',
+        JP: '確認済み A.C.D. エージェント名簿・プロフィール一覧',
+        KR: '확인된 A.C.D. 요원 명단 및 프로필',
+        DE: 'Bestätigte A.C.D.-Agenten – Übersicht & Profile',
+        FR: 'Agents A.C.D. confirmés – Liste et profils',
+        IT: 'Agenti A.C.D. confermati – Elenco e profili',
+        RU: 'Подтверждённые агенты A.C.D. — Список и профили'
+      };
+      title = `${titles[lang] || titles.EN} | ANANTADB`;
     } else if (currentHash.startsWith('#/wiki/characters/')) {
       const charId = currentHash.replace('#/wiki/characters/', '');
-      const charIndices: Record<string, number> = { taffy: 0, richie: 1, lykaia: 2, captain: 3 };
+      const charIndices: Record<string, number> = { taffy: 0, richie: 1, lykaia: 2, captain: 3, shiye: 4, yinglong: 5 };
       const charIdx = charIndices[charId];
       if (charIdx !== undefined && charData[charIdx]) {
         const char = charData[charIdx];
