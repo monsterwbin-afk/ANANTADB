@@ -73,11 +73,11 @@ export function MapSection() {
   const [isTouch, setIsTouch] = useState(false);
   const [loadedSrc, setLoadedSrc] = useState<string | null>(null);
 
-  const handleMapBannerClick = () => {
-    window.history.pushState(null, '', `#/news/article/1`);
-    window.dispatchEvent(new Event('popstate'));
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
+  const newsData = (typeof t('newsData') === 'object' ? t('newsData') : []) as any[];
+  const foundMapIdx = Array.isArray(newsData)
+    ? newsData.findIndex((item: any) => item?.contentIdx === 36)
+    : -1;
+  const mapArticleIndex = foundMapIdx !== -1 ? foundMapIdx : 7;
 
   useEffect(() => {
     const checkMobile = () => {
@@ -203,8 +203,8 @@ export function MapSection() {
       <SectionTitle text={t('sections.mapTitle')} />
 
       {/* Bright Blinking Banner Linking to the Latest Map News */}
-      <div 
-        onClick={handleMapBannerClick}
+      <a 
+        href={`/news/article/${mapArticleIndex}`}
         className="mt-5 p-4.5 bg-ananta-neon/[0.04] border border-ananta-neon/30 hover:border-ananta-neon/90 hover:bg-ananta-neon/[0.08] transition-all duration-300 rounded-lg cursor-pointer flex items-center justify-between gap-4 group/banner shadow-[0_0_15px_rgba(0,229,255,0.03)] hover:shadow-[0_0_20px_rgba(0,229,255,0.15)] select-none"
       >
         <div className="flex items-center gap-3 min-w-0">
@@ -219,7 +219,7 @@ export function MapSection() {
         <div className="flex-shrink-0 w-8 h-8 rounded-full bg-ananta-neon/10 border border-ananta-neon/20 flex items-center justify-center text-ananta-neon group-hover:bg-ananta-neon group-hover:text-black transition-all">
           ➔
         </div>
-      </div>
+      </a>
       
       <div className="grid grid-cols-1 lg:grid-cols-[1fr_320px] gap-8 mt-8">
         

@@ -86,6 +86,14 @@ export const translations = {
     },
     "newsData": [
       {
+        "date": "December 12, 2026",
+        "tag": "GAMEPLAY",
+        "title": "Latest Gameplay Leaks: Stunning High-Altitude Skydiving & Diverse Agents Melee Combat Showcase!",
+        "desc": "New gameplay footage reveals breathtaking high-altitude skydiving through volumetric clouds above Nova City, alongside crisp close-quarters melee fighting movesets across multiple playable characters!",
+        "contentIdx": 43,
+        "pinned": true
+      },
+      {
         "date": "December 9, 2026",
         "tag": "OFFICIAL PV",
         "title": "Brand New 8-Minute Official PV Released: Immerse Yourself in the Ultimate Open-World Experience!",
@@ -665,6 +673,14 @@ export const translations = {
       "mapLegend": "地图区域图例"
     },
     "newsData": [
+      {
+        "date": "December 12, 2026",
+        "tag": "GAMEPLAY",
+        "title": "最新实机爆料：酷炫高空跳伞绝美俯瞰与多角色高燃近战格斗演示！",
+        "desc": "全新实机演示曝光！第一视角感受穿破云霄的高空跳伞与绝美城市全景渲染，更有不同角色风格迥异、拳拳到肉的高燃近战格斗画面集中呈现！",
+        "contentIdx": 43,
+        "pinned": true
+      },
       {
         "date": "December 9, 2026",
         "tag": "OFFICIAL PV",
@@ -1246,6 +1262,14 @@ export const translations = {
     },
     "newsData": [
       {
+        "date": "December 12, 2026",
+        "tag": "GAMEPLAY",
+        "title": "最新實機爆料：酷炫高空跳傘絕美俯瞰與多角色高燃近戰格鬥演示！",
+        "desc": "全新實機演示曝光！第一視角感受穿破雲霄的高空跳傘與絕美城市全景渲染，更有不同角色風格迥異、拳拳到肉的高燃近戰格鬥畫面集中呈現！",
+        "contentIdx": 43,
+        "pinned": true
+      },
+      {
         "date": "December 9, 2026",
         "tag": "OFFICIAL PV",
         "title": "最新8分鐘官方PV發布，大世界沉浸感拉滿，大家盡情期待！",
@@ -1825,6 +1849,14 @@ export const translations = {
       "mapLegend": "マップの凡例"
     },
     "newsData": [
+      {
+        "date": "December 12, 2026",
+        "tag": "GAMEPLAY",
+        "title": "最新ゲームプレイリーク：圧巻の高高度スカイダイビング映像＆多彩なキャラクターの近接格闘アクション！",
+        "desc": "最新実機映像が公開！雲海を突き抜ける美麗な高高度スカイダイビングと、個性豊かなキャラクターたちによる爽快な近接格闘バトルをぜひご覧ください！",
+        "contentIdx": 43,
+        "pinned": true
+      },
       {
         "date": "December 9, 2026",
         "tag": "OFFICIAL PV",
@@ -2406,6 +2438,14 @@ export const translations = {
     },
     "newsData": [
       {
+        "date": "December 12, 2026",
+        "tag": "GAMEPLAY",
+        "title": "최신 게임플레이 유출: 압도적인 비주얼의 고공 스카이다이빙 및 다채로운 캐릭터 근접 격투 액션!",
+        "desc": "새로운 실기 영상 공개! 구름을 가르는 환상적인 고공 스카이다이빙 연출과 여러 캐릭터들의 개성 넘치고 묵직한 근접 격투 액션을 확인해보세요!",
+        "contentIdx": 43,
+        "pinned": true
+      },
+      {
         "date": "December 9, 2026",
         "tag": "OFFICIAL PV",
         "title": "최신 8분 공식 PV 공개: 압도적인 오픈월드 몰입감을 기대해주세요!",
@@ -2985,6 +3025,14 @@ export const translations = {
       "mapLegend": "Kartenlegenden-Zonen"
     },
     "newsData": [
+      {
+        "date": "December 12, 2026",
+        "tag": "GAMEPLAY",
+        "title": "Neueste Gameplay-Leaks: Atemberaubendes Fallschirmspringen & vielfältige Nahkampf-Action der Charaktere!",
+        "desc": "Neue Spielszenen zeigen spektakuläres Fallschirmspringen über Nova City mit beeindruckender Weitsicht sowie packende Nahkampf-Kombos verschiedener spielbarer Agenten!",
+        "contentIdx": 43,
+        "pinned": true
+      },
       {
         "date": "December 9, 2026",
         "tag": "OFFICIAL PV",
@@ -3566,6 +3614,14 @@ export const translations = {
     },
     "newsData": [
       {
+        "date": "December 12, 2026",
+        "tag": "GAMEPLAY",
+        "title": "Dernières Fuites de Gameplay : Saut en Parachute Spectaculaire & Combats au Corps à Corps Variés !",
+        "desc": "De nouvelles séquences montrent un saut en parachute époustouflant au-dessus de Nova City ainsi que les styles de combat rapproché uniques de plusieurs personnages !",
+        "contentIdx": 43,
+        "pinned": true
+      },
+      {
         "date": "December 9, 2026",
         "tag": "OFFICIAL PV",
         "title": "Tout Nouveau PV Officiel de 8 Minutes : Plongez dans l'Expérience Ultime en Monde Ouvert !",
@@ -4146,6 +4202,14 @@ export const translations = {
     },
     "newsData": [
       {
+        "date": "December 12, 2026",
+        "tag": "GAMEPLAY",
+        "title": "Ultime Leak di Gameplay: Spettacolare Lancio con il Paracadute & Combattimento Corpo a Corpo tra Personaggi!",
+        "desc": "Nuove sequenze mostrano un mozzafiato lancio con il paracadute ad alta quota su Nova City e gli stili di combattimento corpo a corpo di diversi agenti!",
+        "contentIdx": 43,
+        "pinned": true
+      },
+      {
         "date": "December 9, 2026",
         "tag": "OFFICIAL PV",
         "title": "Nuovo PV Ufficiale di 8 Minuti Rilasciato: Immergiti nell'Esperienza Open-World Definitiva!",
@@ -4725,6 +4789,14 @@ export const translations = {
       "mapLegend": "Легенда зон карты"
     },
     "newsData": [
+      {
+        "date": "December 12, 2026",
+        "tag": "GAMEPLAY",
+        "title": "Последние утечки геймплея: Захватывающий прыжок с парашютом и ближний бой разных персонажей!",
+        "desc": "Новые геймплейные кадры демонстрируют эффектный прыжок с парашютом над Нова-Сити с потрясающей графикой и разнообразные приемы ближнего боя разных агентов!",
+        "contentIdx": 43,
+        "pinned": true
+      },
       {
         "date": "December 9, 2026",
         "tag": "OFFICIAL PV",
